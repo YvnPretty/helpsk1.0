@@ -92,3 +92,4 @@ Para asegurar la integridad de la información y el flujo correcto de los proces
 
 ---
 <p align="center">Réplica y personalización por <b>prettyvatt00</b> | Creador Original: <b>Roldán Aquino Segura</b></p>
+KAN-2 //* Hola papus 
